@@ -1,0 +1,5 @@
+# opencv-python、headless 与 contrib 共用同一个 cv2 目录，三者只能装一个。
+# contrib 是超集，因此屏蔽另外两个。
+opencv-python; sys_platform == 'never'
+opencv-python-headless; sys_platform == 'never'
+opencv-contrib-python==4.10.0.84

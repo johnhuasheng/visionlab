@@ -1,0 +1,131 @@
+{
+  "format": 1,
+  "name": "示例1 摄像头实时物体识别",
+  "created": "2026-12-23 12:21",
+  "modified": "2026-12-23 12:21:20",
+  "is_demo": true,
+  "notes": "使用通用 COCO 预训练模型识别日常物体，不能用于工业缺陷判定。",
+  "active": 0,
+  "schemes": [
+    {
+      "name": "物体识别",
+      "mode": "detect",
+      "product": "日常物体",
+      "detect": {
+        "model": "C:\\Users\\HJK\\Desktop\\项目\\VisionLab-视觉检测\\models\\pretrained\\yolo11n.pt",
+        "conf": 0.35,
+        "iou": 0.5,
+        "classes": null,
+        "roi": null,
+        "imgsz": 640,
+        "rules": []
+      },
+      "defect": {
+        "template": "",
+        "segment": {
+          "method": "otsu",
+          "value": 128,
+          "invert": false,
+          "min_area": 5000
+        },
+        "quality": {
+          "min_brightness": 15,
+          "max_brightness": 245,
+          "min_sharpness": 8.0
+        },
+        "align": {
+          "min_score": 0.6
+        },
+        "surface": {
+          "enabled": true,
+          "threshold": 26,
+          "min_area": 40,
+          "edge_margin": 5
+        },
+        "contour": {
+          "enabled": true,
+          "min_area": 200
+        },
+        "parts": {
+          "enabled": true,
+          "items": [],
+          "min_score": 0.7,
+          "search": 15
+        },
+        "color": {
+          "enabled": true,
+          "max_delta_e": 6.0,
+          "ref_lab": null
+        },
+        "size": {
+          "enabled": false,
+          "tolerances": {}
+        },
+        "deep": {
+          "enabled": false,
+          "conf": 0.35
+        },
+        "model": ""
+      },
+      "measure": {
+        "auto": true,
+        "segment": {
+          "method": "otsu",
+          "value": 128,
+          "invert": false,
+          "min_area": 1000
+        },
+        "items": [],
+        "tolerances": {}
+      },
+      "track": {
+        "source": "model",
+        "colors": [],
+        "min_area": 800,
+        "min_fill": 0.0,
+        "lines": [],
+        "zones": [],
+        "margin": 6.0,
+        "buffer": 30,
+        "trail": true,
+        "roi": null,
+        "record": true
+      },
+      "ocr": {
+        "roi": null,
+        "read_text": true,
+        "read_code": true,
+        "min_score": 0.5,
+        "regex": "",
+        "expected": []
+      },
+      "flow": {
+        "nodes": [],
+        "links": []
+      }
+    }
+  ],
+  "cameras": [
+    {
+      "name": "笔记本自带摄像头",
+      "spec": {
+        "kind": "camera",
+        "index": 0,
+        "width": 1280,
+        "height": 720,
+        "fps": 30,
+        "controls": {}
+      }
+    }
+  ],
+  "source": {
+    "kind": "camera",
+    "index": 0,
+    "width": 1280,
+    "height": 720,
+    "fps": 30,
+    "controls": {}
+  },
+  "calibration": {},
+  "plc": {}
+}

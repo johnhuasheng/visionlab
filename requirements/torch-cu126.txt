@@ -1,0 +1,5 @@
+# NVIDIA 显卡。索引：https://download.pytorch.org/whl/cu126
+torch==2.14.1+cu126
+torchvision==0.29.1+cu126
+# onnxruntime-gpu 自 1.27 起默认按 CUDA 13 构建；1.26 是最后一个默认 CUDA 12 的版本，与上面的 PyTorch 匹配
+onnxruntime-gpu==1.26.0

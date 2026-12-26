@@ -1,0 +1,39 @@
+{
+  "ui": {
+    "theme": "dark",
+    "font_size": 9,
+    "log_lines": 2000,
+    "layout": "AAAA/wAAAAD9AAAAAwAAAAAAAAC9AAADJ/wCAAAAAfsAAAAOAG4AYQB2AEQAbwBjAGsBAAAARwAAAycAAAB8AP///wAAAAEAAAFDAAADJ/wCAAAAAvsAAAASAHAAYQByAGEAbQBEAG8AYwBrAQAAAEcAAAH1AAAAuQD////7AAAAFAByAGUAcwB1AGwAdABEAG8AYwBrAQAAAkEAAAEtAAAA4AD///8AAAADAAAD5gAAAIz8AQAAAAL7AAAADgBsAG8AZwBEAG8AYwBrAQAAAMIAAAHJAAAAuQD////7AAAAFgBtAG8AbgBpAHQAbwByAEQAbwBjAGsBAAACkAAAAhgAAAFbAP///wAAA+YAAAKWAAAABAAAAAQAAAABAAAAAvwAAAABAAAAAgAAAAEAAAAWAG0AYQBpAG4AVABvAG8AbABiAGEAcgEAAAAA/////wAAAAAAAAAA",
+    "geometry": "AdnQywADAAAAAAIVAAABWQAACAQAAAT6AAACFQAAAXcAAAgEAAAE+gAAAAAAAAAACgAAAAIVAAABdwAACAQAAAT6"
+  },
+  "device": {
+    "prefer": "auto",
+    "half": true
+  },
+  "capture": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30,
+    "drop_frames": false,
+    "reconnect": true
+  },
+  "inspection": {
+    "save_ng": true,
+    "save_ok": false,
+    "save_unknown": true,
+    "trigger": "interval",
+    "interval_s": 1.0,
+    "product": "默认型号"
+  },
+  "ocr": {
+    "engine": "auto"
+  },
+  "autosave": {
+    "enabled": true,
+    "interval_s": 60
+  },
+  "recent_projects": [
+    "C:\\Users\\HJK\\Desktop\\项目\\VisionLab-视觉检测\\workspace\\projects\\示例项目\\示例1 摄像头实时物体识别\\project.json"
+  ],
+  "last_project": "C:\\Users\\HJK\\Desktop\\项目\\VisionLab-视觉检测\\workspace\\projects\\示例项目\\示例1 摄像头实时物体识别\\project.json"
+}

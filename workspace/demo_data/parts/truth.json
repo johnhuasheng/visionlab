@@ -1,0 +1,96 @@
+{
+  "说明": "合成示例图片的真实状态",
+  "px_per_mm": 5.0,
+  "images": {
+    "ok_1.png": {
+      "ok": true,
+      "defect": "ok_1",
+      "boxes": []
+    },
+    "ok_2.png": {
+      "ok": true,
+      "defect": "ok_2",
+      "boxes": []
+    },
+    "ok_3.png": {
+      "ok": true,
+      "defect": "ok_3",
+      "boxes": []
+    },
+    "scratch.png": {
+      "ok": false,
+      "defect": "划痕",
+      "boxes": [
+        [
+          0,
+          [
+            557,
+            192,
+            602,
+            279
+          ]
+        ]
+      ]
+    },
+    "crack.png": {
+      "ok": false,
+      "defect": "裂纹",
+      "boxes": [
+        [
+          1,
+          [
+            223,
+            262,
+            245,
+            342
+          ]
+        ]
+      ]
+    },
+    "stain.png": {
+      "ok": false,
+      "defect": "污渍",
+      "boxes": [
+        [
+          2,
+          [
+            326,
+            191,
+            381,
+            251
+          ]
+        ]
+      ]
+    },
+    "chip.png": {
+      "ok": false,
+      "defect": "缺角",
+      "boxes": [
+        [
+          3,
+          [
+            138,
+            479,
+            180,
+            521
+          ]
+        ]
+      ]
+    },
+    "missing_hole.png": {
+      "ok": false,
+      "defect": "缺件",
+      "boxes": []
+    },
+    "wrong_color.png": {
+      "ok": false,
+      "defect": "wrong_color",
+      "boxes": []
+    },
+    "wrong_size.png": {
+      "ok": false,
+      "defect": "wrong_size",
+      "boxes": []
+    }
+  }
+}
